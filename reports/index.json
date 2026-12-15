@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261215-212112-dcp4",
+      "title": "Kryskàa",
+      "commanders": [
+        "Kryskàa"
+      ],
+      "guild": {
+        "id": "0F087A21-0D2D-F111-BB1D-12683E7B69EB",
+        "name": "Ma Gu Ro",
+        "tag": "MGR"
+      },
+      "dateStart": "2026-12-15T13:21:12.000Z",
+      "dateEnd": "2026-12-15T14:50:30.513Z",
+      "dateLabel": "15/12/2026, 21:21:12 - 15/12/2026, 22:50:30",
+      "url": "https://Azu-u.github.io/JNT/?report=20261215-212112-dcp4",
+      "publishedBy": "Azu-u",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 10,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 44
+      }
+    },
+    {
       "id": "20261214-221353-rdyo",
       "title": "S I L F",
       "commanders": [
